@@ -6,3 +6,6 @@
 # Debug files
 *.ilk
 *.idb
+
+# VS Code settings
+.vscode/
