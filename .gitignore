@@ -1,0 +1,8 @@
+# Compiled files
+*.exe
+*.obj
+*.pdb
+
+# Debug files
+*.ilk
+*.idb
