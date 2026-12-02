@@ -10,12 +10,6 @@ I am currently learning C programming as part of my preparation for core Compute
 
 Here, I will maintain my practice programs, experiments, and projects as I gradually explore the language.
 
-## Repository Structure
-
-| File | Description |
-|---|---|
-| `hello.c` | My first C program |
-
 ## Tools Used
 
 - C Programming
