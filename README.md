@@ -6,7 +6,7 @@ This repository documents my journey of learning C programming, building strong 
 
 ## About This Repository
 
-I am currently learning C programming as part of my preparation for core Computer Science subjects.
+I am currently learning C programming as part of my preparation for Computer Science subjects.
 
 Here, I will maintain my practice programs, experiments, and projects as I gradually explore the language.
 
